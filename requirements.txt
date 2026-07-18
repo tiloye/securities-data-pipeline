@@ -98,7 +98,7 @@ markupsafe==3.0.3
 mashumaro==3.14
 mdurl==0.1.2
 more-itertools==10.8.0
-msgpack==1.1.2
+msgpack==1.2.1
 multidict==6.7.1
 multitasking==0.0.12
 mypy-extensions==1.1.0
